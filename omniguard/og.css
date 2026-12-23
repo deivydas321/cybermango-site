@@ -195,7 +195,6 @@ input[type="range"]:hover::-webkit-slider-thumb { transform: scale(1.12); }
 .plan li::before { content: "✓"; font-weight: 700; color: var(--green); }
 .plan.free li::before { color: var(--lime); }
 .plan .btn { margin-top: auto; position: relative; z-index: 1; }
-.plans-note { margin-top: 1.25rem; text-align: center; font-size: 0.85rem; color: var(--mute); }
 
 /* FAQ */
 .faq { max-width: 50rem; margin: 0 auto; }
@@ -319,11 +318,9 @@ input[type="range"]:hover::-webkit-slider-thumb { transform: scale(1.12); }
 .gal figcaption b { color: var(--ink); }
 
 .plans { grid-template-columns: 1fr; }
-@media (min-width: 900px) { .plans { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .plan { padding: 1.5rem; }
 .plan .price { font-size: 2.6rem; }
 .plan .yr { color: var(--body); }
-.plans-note { text-align: left; }
 
 .faq { max-width: none; margin: 0; border-top: 1px solid var(--line); }
 .final { padding: 4.5rem 1.5rem; }
