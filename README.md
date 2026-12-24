@@ -9,6 +9,7 @@ step, published with GitHub Pages from the `main` branch.
 | `cybermango.ai/omniguard/` | `omniguard/index.html` — Omniguard landing page |
 | `cybermango.ai/omniguard/guides/…` | `omniguard/guides/*/index.html` — English guides |
 | `cybermango.ai/omniguard/de/…` | `omniguard/de/*/index.html` — German guides |
+| `cybermango.ai/google2e9a14bd23b25f14.html` | proves site ownership to Google Search Console; keep it |
 | any missing path | `404.html` |
 
 Each page has its own look:
