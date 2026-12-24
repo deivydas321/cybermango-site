@@ -94,13 +94,15 @@ const el = (tag, attrs = {}, text) => {
     todayLine.setAttribute("y1", y(p));
 
     const discounted = p < WAS;
-    was.hidden = off.hidden = ref.hidden = !discounted;
-    off.textContent = `−${Math.round((1 - p / WAS) * 100)}%`;
+    was.hidden = ref.hidden = !discounted;
+    // The percentage counts from the 30-day low, not the old price (CJEU C-330/23, Aldi Süd).
+    const pct = Math.round((1 - p / LOW) * 100);
+    off.hidden = pct <= 0;
+    off.textContent = `−${pct}%`;
 
     if (state === "good") {
-      const pct = Math.round((1 - p / LOW) * 100);
       vIcon.textContent = "✓";
-      vTitle.textContent = pct > 0 ? `Genuine discount — ${pct}% under the 30-day low` : "Matches the 30-day low";
+      vTitle.textContent = pct > 0 ? `Real discount: ${pct}% under the 30-day low` : "Matches the 30-day low";
       vText.textContent = "The 30-day low is shown automatically.";
     } else if (state === "warn") {
       vIcon.textContent = "!";

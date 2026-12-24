@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Omniguard — 30-day lowest price &amp; EU withdrawal button for Shopify</title>
-  <meta name="description" content="Omniguard shows the EU Omnibus 30-day lowest price next to every discount, adds the EU withdrawal button, and warns you about weak discounts. 20 languages. Free on every Shopify plan." />
-  <link rel="canonical" href="https://cybermango.ai/omniguard" />
+  <title>30-Day Lowest Price App for Shopify, Free | Omniguard</title>
+  <meta name="description" content="Show the EU 30-day lowest price, withdrawal button and legal guarantee notice on your Shopify store. In 20 languages, no code. Free on every Shopify plan." />
+  <link rel="canonical" href="https://cybermango.ai/omniguard/" />
   <meta name="theme-color" content="#072e22" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Cyber Mango" />
-  <meta property="og:title" content="Omniguard — the 30-day lowest price, on every product" />
-  <meta property="og:description" content="EU Omnibus price display, withdrawal button and discount alerts for Shopify. Free on every Shopify plan." />
-  <meta property="og:url" content="https://cybermango.ai/omniguard" />
+  <meta property="og:title" content="Omniguard: the 30-day lowest price on every Shopify sale" />
+  <meta property="og:description" content="The EU 30-day lowest price, withdrawal button and legal guarantee notice for Shopify. Free on every Shopify plan." />
+  <meta property="og:url" content="https://cybermango.ai/omniguard/" />
   <meta property="og:image" content="https://cybermango.ai/omniguard/img/s-storefront.jpg" />
   <meta property="og:image:width" content="1600" />
   <meta property="og:image:height" content="900" />
@@ -19,9 +19,7 @@
   <meta name="twitter:image" content="https://cybermango.ai/omniguard/img/s-storefront.jpg" />
   <link rel="icon" href="/omniguard/img/icon-64.png" type="image/png" />
   <link rel="apple-touch-icon" href="/omniguard/img/apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="preload" href="/omniguard/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/omniguard/og.css" />
   <script type="application/ld+json">
   {
@@ -30,7 +28,7 @@
     "name": "Omniguard Omnibus & Withdrawal",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Shopify",
-    "url": "https://cybermango.ai/omniguard",
+    "url": "https://cybermango.ai/omniguard/",
     "installUrl": "https://apps.shopify.com/omniguard",
     "image": "https://cybermango.ai/omniguard/img/icon-256.png",
     "publisher": { "@type": "Organization", "name": "Cyber Mango", "url": "https://cybermango.ai/" },
@@ -42,13 +40,14 @@
 
   <header class="nav" id="nav">
     <div class="wrap">
-      <a href="/omniguard" class="brand" aria-label="Omniguard home">
+      <a href="/omniguard/" class="brand" aria-label="Omniguard home">
         <img src="/omniguard/img/icon-64.png" alt="" width="32" height="32" />
         Omniguard
       </a>
       <nav class="nav-links" aria-label="Main">
         <a href="#check">Free check</a>
         <a href="#features">Features</a>
+        <a href="#guides">Guides</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
       </nav>
@@ -65,8 +64,8 @@
             <span class="stars" aria-hidden="true">★★★★★</span>
             <span>5.0 on the Shopify App Store</span>
           </a>
-          <h1>Every sale price has a past. <em>Show it.</em></h1>
-          <p class="lede">Omniguard shows the 30-day lowest price next to every discount, as EU law requires. Automatically, in your shopper's language.</p>
+          <h1>The 30-day lowest price, <em>on every Shopify sale.</em></h1>
+          <p class="lede">Omniguard records your prices and shows the lowest one beside each discount, as EU law requires. It also adds the EU withdrawal button and the legal guarantee notice. Free on every Shopify plan.</p>
           <div class="cta-row">
             <a href="https://apps.shopify.com/omniguard" class="btn btn-lime" rel="noopener">Install free on Shopify</a>
             <a href="#check" class="btn btn-ghost-d">Check my store</a>
@@ -93,7 +92,7 @@
               <div class="pdp-price">
                 <span class="now">€750.00</span>
                 <span class="was">€1,025.00</span>
-                <span class="off">−27%</span>
+                <span class="off">−9%</span>
               </div>
               <div class="pdp-ref"><span>Previous lowest price (30 days):</span> <b>€820.00</b></div>
             </div>
@@ -112,8 +111,8 @@
       <div class="wrap">
         <div class="check">
           <div class="check-copy">
-            <h2>Is your store compliant?</h2>
-            <p>Enter your shop address. We look at a few of your discounted products and tell you what's missing.</p>
+            <h2>What is your store missing?</h2>
+            <p>Enter your shop address. We look at a few of your discounted products for the three things EU rules ask for.</p>
             <form class="check-form" id="check-form" data-endpoint="https://omniguard.onrender.com/api/compliance-check" novalidate>
               <label class="sr" for="check-url">Your shop address</label>
               <input id="check-url" name="url" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="yourstore.com" required />
@@ -140,12 +139,15 @@
       <div class="wrap">
         <h2 class="h2">What you get</h2>
         <div class="feats">
-          <div><b>30-day lowest price</b><p>Next to every discount, on every product and variant.</p></div>
-          <div><b>20 languages</b><p>Translated for your shopper, or write your own wording.</p></div>
-          <div><b>EU withdrawal button</b><p>A footer link with the confirmation flow built in.</p></div>
-          <div><b>Discount alerts</b><p>Flags products priced above their 30-day low.</p></div>
-          <div><b>Audit log</b><p>Tamper-evident price history, exportable as CSV.</p></div>
-          <div><b>Matches your theme</b><p>Plain text or pill, in your colours and fonts.</p></div>
+          <div><h3>30-day lowest price</h3><p>Beside your sale prices, for each variant and each Shopify market with its own prices.</p></div>
+          <div><h3>Automatic discounts</h3><p>Shopify applies these in the cart, so other price trackers can miss them. Omniguard records them.</p></div>
+          <div><h3>EU withdrawal button</h3><p>A footer button and short form with no login. You and your shopper both get a dated email.</p></div>
+          <div><h3>Legal guarantee notice</h3><p>The official EU notice in 24 languages, behind a link or in full.</p></div>
+          <div><h3>GARAN label</h3><p>For products whose producer gives a free guarantee of more than two years.</p></div>
+          <div><h3>Price alerts</h3><p>Flags products priced above their 30-day low, before shoppers notice.</p></div>
+          <div><h3>Price change log</h3><p>A tamper-evident record of every change. Export it as CSV.</p></div>
+          <div><h3>Your theme, their language</h3><p>Your colours, fonts and wording, with labels in 20 languages.</p></div>
+          <div><h3>Lowest price guarantee</h3><p>An optional badge and claim form for shoppers who find a lower price elsewhere.</p></div>
         </div>
       </div>
     </section>
@@ -161,29 +163,38 @@
       </div>
       <div class="gal" id="gal" tabindex="0" aria-label="App screenshots">
         <figure>
-          <img src="/omniguard/img/s-storefront.jpg" width="1600" height="900" alt="Product page showing the previous lowest price under the price, with wording, style and language options." />
-          <figcaption><b>On your storefront.</b> The 30-day low and legal guarantee link, right on the product page.</figcaption>
+          <img src="/omniguard/img/s-storefront.jpg" width="1600" height="900" loading="lazy" alt="Product page with a sale price of €149, a crossed-out €199 and the line Previous lowest price (30 days): €179." />
+          <figcaption><b>On your product page.</b> The 30-day low sits under the price.</figcaption>
         </figure>
         <figure>
-          <img src="/omniguard/img/s-alerts.jpg" width="1600" height="900" loading="lazy" alt="Products table with one product flagged as above its 30-day low." />
-          <figcaption><b>Price alerts.</b> Products priced above their 30-day low are flagged.</figcaption>
+          <img src="/omniguard/img/s-withdrawal.jpg" width="1600" height="900" loading="lazy" alt="Withdraw from contract here button in a shop footer, the form it opens and the dated confirmation email." />
+          <figcaption><b>Withdrawal button.</b> Footer button, short form, dated email.</figcaption>
         </figure>
         <figure>
-          <img src="/omniguard/img/s-customize.jpg" width="1600" height="900" loading="lazy" alt="Theme editor settings for the Omniguard lowest price block, including a custom label." />
-          <figcaption><b>Theme editor.</b> Your wording, your style, an EU &amp; UK-only switch.</figcaption>
+          <img src="/omniguard/img/s-legal-guarantee.jpg" width="1600" height="900" loading="lazy" alt="The official EU legal guarantee notice in English." />
+          <figcaption><b>Legal guarantee notice.</b> The official EU notice, in the shopper’s language.</figcaption>
         </figure>
         <figure>
-          <img src="/omniguard/img/s-products.jpg" width="1600" height="900" loading="lazy" alt="Products list showing each product's current price next to its 30-day low and data freshness." />
-          <figcaption><b>Every product, tracked daily.</b> Current price next to the 30-day low.</figcaption>
+          <img src="/omniguard/img/s-customize.jpg" width="1600" height="900" loading="lazy" alt="Omniguard settings in the Shopify theme editor beside price labels in German, French, Italian and Polish." />
+          <figcaption><b>Theme editor.</b> Your colours, font and wording.</figcaption>
         </figure>
         <figure>
-          <img src="/omniguard/img/s-audit.jpg" width="1600" height="900" loading="lazy" alt="Audit log showing all 2,361 snapshots passing hash-chain verification." />
-          <figcaption><b>Audit log.</b> Hash-chain verified and exportable as CSV.</figcaption>
+          <img src="/omniguard/img/s-audit.jpg" width="1600" height="900" loading="lazy" alt="Price change log showing that all price records pass verification, with a list of daily checks." />
+          <figcaption><b>Price change log.</b> Checked daily, exportable as CSV.</figcaption>
         </figure>
-        <figure>
-          <img src="/omniguard/img/s-setup.jpg" width="1600" height="900" loading="lazy" alt="Three setup steps: install Omniguard, add the block, style it and save." />
-          <figcaption><b>Setup.</b> Three steps on any Shopify theme.</figcaption>
-        </figure>
+      </div>
+    </section>
+
+    <!-- Guides -->
+    <section class="sec" id="guides" style="padding-top:0">
+      <div class="wrap">
+        <h2 class="h2">Guides to the EU rules</h2>
+        <div class="guides">
+          <a href="/omniguard/guides/shopify-30-day-lowest-price/"><h3>How to show the 30-day lowest price on Shopify</h3><p>When you need it, which price counts and how to get the percentage right.</p></a>
+          <a href="/omniguard/guides/shopify-eu-withdrawal-button/"><h3>The EU withdrawal button on Shopify</h3><p>What it must do since 19 June 2026, and three ways to add it.</p></a>
+          <a href="/omniguard/guides/eu-legal-guarantee-notice-garan-label/"><h3>The EU legal guarantee notice and the GARAN label</h3><p>Which one your shop needs since 27 September 2026, and where it goes.</p></a>
+        </div>
+        <p class="guides-de" lang="de">Auf Deutsch: <a href="/omniguard/de/30-tage-tiefstpreis-shopify/" hreflang="de">30-Tage-Tiefstpreis in Shopify anzeigen</a> · <a href="/omniguard/de/widerrufsbutton-shopify/" hreflang="de">Widerrufsbutton in Shopify einrichten</a></p>
       </div>
     </section>
 
@@ -208,11 +219,15 @@
         <div class="faq">
           <details>
             <summary>What does the Omnibus Directive require?<span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-            <p>When you announce a price reduction in the EU, you must also show the lowest price the product had in the 30 days before it. Omniguard records your prices, works out that number and displays it.</p>
+            <p>When you announce a price reduction in the EU, you must also show the lowest price the product had in the 30 days before it. Omniguard records your prices, works out that number and displays it. <a href="/omniguard/guides/shopify-30-day-lowest-price/">Read the full guide</a>.</p>
           </details>
           <details>
             <summary>Do I need a developer?<span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
             <p>No. Install the app and add the Omniguard block in your theme editor. No theme files are edited.</p>
+          </details>
+          <details>
+            <summary>When should I install it?<span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <p>Before your next sale. The app can only record prices from the day you install it, and the rule looks back 30 days.</p>
           </details>
           <details>
             <summary>Will it slow down my store?<span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
@@ -228,7 +243,7 @@
 
     <!-- Final CTA -->
     <section class="final">
-      <h2>Compliant by this afternoon.</h2>
+      <h2>Your price history starts the day you install.</h2>
       <div class="cta-row">
         <a href="https://apps.shopify.com/omniguard" class="btn btn-white" rel="noopener">Install free on Shopify</a>
       </div>

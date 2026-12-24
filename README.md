@@ -6,7 +6,9 @@ step, published with GitHub Pages from the `main` branch.
 | URL | File |
 | --- | --- |
 | `cybermango.ai/` | `index.html` — Cyber Mango company page |
-| `cybermango.ai/omniguard` | `omniguard/index.html` — Omniguard landing page |
+| `cybermango.ai/omniguard/` | `omniguard/index.html` — Omniguard landing page |
+| `cybermango.ai/omniguard/guides/…` | `omniguard/guides/*/index.html` — English guides |
+| `cybermango.ai/omniguard/de/…` | `omniguard/de/*/index.html` — German guides |
 | any missing path | `404.html` |
 
 Each page has its own look:
@@ -19,6 +21,16 @@ Each page has its own look:
 The icon and screenshots in `omniguard/img/` are the ones on the live listing
 (https://apps.shopify.com/omniguard). Pricing, languages and feature copy on
 the Omniguard page mirror that listing, so update both together.
+
+The guides share `omniguard/guide.css` and need no script. When you add or change one:
+
+- use the address with a trailing slash in links, canonical tags and
+  `sitemap.xml`, because Pages redirects `/omniguard` to `/omniguard/`
+- update the date in the sitemap, the page's JSON-LD and the "Checked" line,
+  and check legal statements against the sources listed on the page
+- keep the English and German versions linked through `hreflang`
+
+Fonts are in `omniguard/fonts/`, so the Omniguard pages load nothing from Google.
 
 ## Publishing
 

@@ -1,5 +1,47 @@
 /* Omniguard landing page. Colours follow the Shopify App Store listing. */
 
+/* Fonts are served from this site, so no visitor data goes to Google. */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/omniguard/fonts/inter-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/omniguard/fonts/inter.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("/omniguard/fonts/jetbrains-mono.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url("/omniguard/fonts/plus-jakarta-sans-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url("/omniguard/fonts/plus-jakarta-sans.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   --green: #0f6e50;
   --green-2: #0b5a41;
@@ -309,7 +351,7 @@ input[type="range"]:hover::-webkit-slider-thumb { transform: scale(1.12); }
 @media (min-width: 700px) { .feats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1040px) { .feats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .feats > div { padding: 1.25rem 0; border-top: 1px solid var(--line); }
-.feats b { font-family: var(--display); font-weight: 700; font-size: 1.15rem; letter-spacing: -0.02em; color: var(--ink); }
+.feats h3 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; letter-spacing: -0.02em; color: var(--ink); }
 .feats p { margin-top: 0.25rem; font-size: 0.97rem; }
 
 .gal { padding-bottom: 0; }
@@ -333,3 +375,14 @@ input[type="range"]:hover::-webkit-slider-thumb { transform: scale(1.12); }
 .gal-head .h2 { margin-bottom: 0; }
 .gal-nav button { width: 2.6rem; height: 2.6rem; border-color: rgb(13 31 24 / 0.2); color: var(--ink); }
 .gal-nav button:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+/* Guide list */
+.guides { display: grid; gap: 1rem; }
+@media (min-width: 900px) { .guides { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.guides a { display: block; padding: 1.5rem; border: 1px solid var(--line); border-radius: 1.25rem; background: var(--card); transition: border-color .2s; }
+.guides a:hover { border-color: var(--green); }
+.guides h3 { font-size: 1.2rem; letter-spacing: -0.02em; line-height: 1.25; }
+.guides p { margin-top: 0.5rem; font-size: 0.95rem; }
+.guides-de { margin-top: 1.25rem; font-size: 0.95rem; }
+.guides-de a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.faq details p a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
