@@ -1,0 +1,41 @@
+/* Omniguard guides: long-form pages under /omniguard/guides/ and /omniguard/de/.
+   Loaded after og.css, which holds the colours, buttons, nav and footer. */
+
+.guide { padding: 7rem 0 3rem; }
+.guide > .wrap { max-width: 50rem; }
+.guide h1 { margin-top: 1rem; font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.05; overflow-wrap: break-word; }
+.g-crumb, .g-date { font-size: 0.85rem; color: var(--mute); }
+.g-crumb a:hover { color: var(--green); }
+.g-lede { margin-top: 1.25rem; font-size: 1.2rem; }
+.g-date { margin-top: 1rem; }
+
+.g-answer { margin-top: 2rem; padding: 1.25rem 1.5rem; border-radius: 1.1rem; background: var(--mint); color: var(--ink); }
+.g-toc { margin-top: 2rem; }
+.g-toc b { font-family: var(--display); color: var(--ink); }
+.g-toc ul { margin: 0.6rem 0 0; padding: 0; list-style: none; columns: 2 16rem; }
+.g-toc li { padding: 0.2rem 0; break-inside: avoid; }
+
+.g-toc a, .g-body p a, .g-body li a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.g-body h2 { margin-top: 3rem; font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.15; scroll-margin-top: 5.5rem; }
+.g-body h3 { margin-top: 1.75rem; font-size: 1.15rem; letter-spacing: -0.02em; font-weight: 700; }
+.g-body p { margin-top: 1rem; }
+.g-body h3 + p { margin-top: 0.4rem; }
+.g-body ul, .g-body ol { margin: 1rem 0 0; padding-left: 1.4rem; }
+.g-body li { margin-top: 0.5rem; }
+.g-body b { color: var(--ink); font-weight: 600; }
+
+.g-table { margin-top: 1.25rem; overflow-x: auto; border: 1px solid var(--line); border-radius: 1rem; background: var(--card); }
+.g-table table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.g-table th, .g-table td { padding: 0.75rem 1rem; text-align: left; vertical-align: top; }
+.g-table th { color: var(--ink); font-weight: 600; }
+.g-table td { border-top: 1px solid var(--line); }
+.g-table td:first-child { color: var(--ink); }
+
+.g-body figure { margin: 1.75rem 0 0; }
+.g-body figure img { width: 100%; border-radius: 1rem; }
+.g-body figcaption { margin-top: 0.6rem; font-size: 0.88rem; color: var(--mute); }
+
+.g-cta { margin-top: 3.5rem; padding: 2rem 1.75rem; border-radius: 1.5rem; background: var(--green); color: rgb(255 255 255 / 0.85); }
+.g-cta h2 { margin-top: 0; color: #fff; }
+.g-cta .cta-row { margin-top: 1.5rem; }
+.g-src { font-size: 0.92rem; }
