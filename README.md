@@ -31,6 +31,9 @@ The guides share `omniguard/guide.css` and need no script. When you add or chang
   and check legal statements against the sources listed on the page
 - keep the English and German versions linked through `hreflang`
 
+Links to the App Store carry `utm_source=cybermango.ai` and the page's name as
+`utm_campaign`, so Google Analytics can show which page sent a visitor.
+
 Fonts are in `omniguard/fonts/`, so the Omniguard pages load nothing from Google.
 
 ## Publishing
